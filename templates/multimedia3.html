@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia 3 - Videos y Audio</title>
+    <link rel="stylesheet" href="../statics/styles.css">
+    <style>
+        .multimedia-container {
+            display: grid;
+            gap: 40px;
+            margin: 40px 0;
+        }
+        
+        .seccion {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+        
+        .seccion h2 {
+            color: #2d3748;
+            margin-bottom: 25px;
+            text-align: center;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        .videos-grid, .audios-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        
+        .video-mp4, .audio-item {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            transition: transform 0.3s ease;
+        }
+        
+        .video-mp4:hover, .audio-item:hover {
+            transform: translateY(-3px);
+        }
+        
+        .video-mp4 h3, .audio-item h3 {
+            color: #4a5568;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        video, audio {
+            width: 100%;
+            border-radius: 8px;
+        }
+        
+        .media-info {
+            margin-top: 10px;
+            text-align: center;
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎵 Videos MP4 y Audio</h1>
+            <p class="descripcion">Reproduce videos y música directamente en tu navegador</p>
+        </header>
+
+        <div class="multimedia-container">
+            <!-- Sección de Videos MP4 -->
+            <div class="seccion">
+                <h2>🎥 Videos MP4</h2>
+                <div class="videos-grid">
+                    <div class="video-mp4">
+                        <h3>Naturaleza en 4K</h3>
+                        <video controls>
+                            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                            Tu navegador no soporta el elemento video.
+                        </video>
+                        <div class="media-info">Duración: 0:30 | Formato: MP4</div>
+                    </div>
+                    
+                    <div class="video-mp4">
+                        <h3>Animación Creativa</h3>
+                        <video controls>
+                            <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
+                            Tu navegador no soporta el elemento video.
+                        </video>
+                        <div class="media-info">Duración: 0:15 | Formato: MP4</div>
+                    </div>
+                    
+                    <div class="video-mp4">
+                        <h3>Efectos Visuales</h3>
+                        <video controls>
+                            <source src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4" type="video/mp4">
+                            Tu navegador no soporta el elemento video.
+                        </video>
+                        <div class="media-info">Duración: 0:45 | Formato: MP4</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sección de Audio -->
+            <div class="seccion">
+                <h2>🎵 Música y Sonidos</h2>
+                <div class="audios-grid">
+                    <div class="audio-item">
+                        <h3>Música Relajante</h3>
+                        <audio controls>
+                            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                            Tu navegador no soporta el elemento audio.
+                        </audio>
+                        <div class="media-info">Duración: 2:30 | Formato: MP3</div>
+                    </div>
+                    
+                    <div class="audio-item">
+                        <h3>Sonidos de Naturaleza</h3>
+                        <audio controls>
+                            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+                            Tu navegador no soporta el elemento audio.
+                        </video>
+                        <div class="media-info">Duración: 3:15 | Formato: MP3</div>
+                    </div>
+                    
+                    <div class="audio-item">
+                        <h3>Música Épica</h3>
+                        <audio controls>
+                            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mpeg">
+                            Tu navegador no soporta el elemento audio.
+                        </audio>
+                        <div class="media-info">Duración: 4:10 | Formato: MP3</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="volver-inicio">
+            <button class="btn-normal" onclick="window.location.href='../index.html'">🏠 Volver al Inicio</button>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú 3 - Estilo Creativo</title>
+    <link rel="stylesheet" href="../statics/styles.css">
+    <style>
+        .menu-creativo {
+            background: #1a1a1a;
+            border-radius: 25px;
+            padding: 50px;
+            margin: 40px 0;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .menu-creativo::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4);
+        }
+        
+        .menu-creativo-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .menu-creativo-header h2 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .menu-creativo-header p {
+            color: #ccc;
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .menu-grid-creativo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        
+        .menu-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.4s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .menu-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+            transition: left 0.5s;
+        }
+        
+        .menu-card:hover::before {
+            left: 100%;
+        }
+        
+        .menu-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            background: rgba(255, 255, 255, 0.1);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        }
+        
+        .card-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+        
+        .menu-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #4ecdc4;
+        }
+        
+        .menu-card p {
+            color: #aaa;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .card-price {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #ff6b6b;
+            margin-top: 15px;
+        }
+        
+        .card-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: #ff6b6b;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎨 Menú Creativo</h1>
+            <p class="descripcion">Diseño innovador con efectos visuales impactantes</p>
+        </header>
+
+        <div class="menu-creativo">
+            <div class="menu-creativo-header">
+                <h2>Gastro Experience</h2>
+                <p>Fusión de sabores en un concepto vanguardista</p>
+            </div>
+            
+            <div class="menu-grid-creativo">
+                <div class="menu-card">
+                    <span class="card-icon">🍣</span>
+                    <div class="card-badge">Nuevo</div>
+                    <h3>Sushi Fusion</h3>
+                    <p>Rollos creativos con ingredientes de temporada y sabores internacionales</p>
+                    <div class="card-price">G48.000</div>
+                </div>
+                
+                <div class="menu-card">
+                    <span class="card-icon">🥩</span>
+                    <div class="card-badge">Chef's Pick</div>
+                    <h3>Wagyu Experience</h3>
+                    <p>Carne wagyu grado A5 con reducción de vino tinto y trufas</p>
+                    <div class="card-price">G43.000</div>
+                </div>
+                
+                <div class="menu-card">
+                    <span class="card-icon">🍝</span>
+                    <h3>Pasta Molecular</h3>
+                    <p>Espaguetis de calamar con esferificación de tomate y albahaca</p>
+                    <div class="card-price">G45.000</div>
+                </div>
+                
+                <div class="menu-card">
+                    <span class="card-icon">🍨</span>
+                    <div class="card-badge">Popular</div>
+                    <h3>Dessert Art</h3>
+                    <p>Creación artística con chocolate, frutos rojos y oro comestible</p>
+                    <div class="card-price">G36.000</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="volver-inicio">
+            <button class="btn-normal" onclick="window.location.href='../index.html'">🏠 Volver al Inicio</button>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú 1 - Estilo Moderno</title>
+    <link rel="stylesheet" href="../statics/styles.css">
+    <style>
+        .menu-moderno {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 20px;
+            padding: 40px;
+            margin: 40px 0;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+        
+        .menu-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .menu-header h2 {
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .menu-header p {
+            color: #e0e0e0;
+            font-size: 1.1rem;
+        }
+        
+        .menu-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        
+        .menu-item {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            color: white;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .menu-item:hover {
+            transform: translateY(-8px);
+            background: rgba(255, 255, 255, 0.2);
+        }
+        
+        .menu-item i {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+        
+        .menu-item h3 {
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+        
+        .menu-item p {
+            opacity: 0.9;
+            font-size: 0.9rem;
+        }
+        
+        .menu-price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-top: 15px;
+            color: #ffd700;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍽️ Menú Moderno</h1>
+            <p class="descripcion">Diseño contemporáneo con efectos modernos</p>
+        </header>
+
+        <div class="menu-moderno">
+            <div class="menu-header">
+                <h2>Restaurante Moderno</h2>
+                <p>Sabores innovadores en ambiente único</p>
+            </div>
+            
+            <div class="menu-items">
+                <div class="menu-item">
+                    <i>🥗</i>
+                    <h3>Ensalada Fresca</h3>
+                    <p>Mezcla de hojas verdes con aderezo especial</p>
+                    <div class="menu-price">G32.000</div>
+                </div>
+                
+                <div class="menu-item">
+                    <i>🍝</i>
+                    <h3>Pasta Artesanal</h3>
+                    <p>Pasta fresca con salsa de tomate casera</p>
+                    <div class="menu-price">G43.000</div>
+                </div>
+                
+                <div class="menu-item">
+                    <i>🍖</i>
+                    <h3>Carne Premium</h3>
+                    <p>Corte seleccionado con guarniciones</p>
+                    <div class="menu-price">G54.999</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="volver-inicio">
+            <button class="btn-normal" onclick="window.location.href='../index.html'">🏠 Volver al Inicio</button>
+        </div>
+    </div>
+</body>
+</html>

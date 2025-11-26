@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia 1 - Mapas Interactivos</title>
+    <link rel="stylesheet" href="../statics/styles.css">
+    <style>
+        .mapas-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .mapa-item {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .mapa-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .mapa-item h3 {
+            color: #2d3748;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .mapa-iframe {
+            width: 100%;
+            height: 300px;
+            border: none;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌍 Mapas Interactivos</h1>
+            <p class="descripcion">Explora diferentes lugares del mundo con estos mapas interactivos</p>
+        </header>
+
+        <div class="mapas-container">
+            <div class="mapa-item">
+                <h3>🗺️ Google Maps - Torre Eiffel</h3>
+                <iframe class="mapa-iframe" 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9916256937595!2d2.292292615509614!3d48.85837007928746!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sTorre%20Eiffel!5e0!3m2!1ses!2ses!4v1643303774735"
+                        allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+            
+            <div class="mapa-item">
+                <h3>🗺️ Google Maps - Machu Picchu</h3>
+                <iframe class="mapa-iframe" 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.008110238895!2d-72.545985385179!3d-13.163170990717!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x916d9a5f89555555%3A0x3a10370ea4a01a27!2sMachu%20Picchu!5e0!3m2!1ses!2ses!4v1643303774735"
+                        allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+            
+            <div class="mapa-item">
+                <h3>🗺️ Google Maps - Gran Muralla China</h3>
+                <iframe class="mapa-iframe" 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2960.486674796246!2d116.570375315442!3d40.43190727962085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35f121d7687f2ccf%3A0xd040259b950522df!2sGran%20Muralla%20China!5e0!3m2!1ses!2ses!4v1643303774735"
+                        allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </div>
+
+        <div class="volver-inicio">
+            <button class="btn-normal" onclick="window.location.href='../index.html'">🏠 Volver al Inicio</button>
+        </div>
+    </div>
+</body>
+</html>

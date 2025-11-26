@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Formularios - Inicio</title>
+    <link rel="stylesheet" href="statics/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 id="titulo-principal">Proyecto Formularios Interactivos</h1>
+            <p class="descripcion">Explora diferentes tipos de contenido multimedia y menús interactivos</p>
+        </header>
+
+        <main>
+            <div class="usuario-info">
+                <h2 id="mensaje-bienvenida">¡Bienvenido!</h2>
+                <p id="nombre-usuario"></p>
+            </div>
+
+            <div class="botones-container">
+                <!-- Botón desplegable 1 -->
+                <div class="dropdown">
+                    <button class="dropdown-btn">Multimedia ▾</button>
+                    <div class="dropdown-content">
+                        <a href="templates/multimedia1.html">Multimedia 1 - Mapas</a>
+                        <a href="templates/multimedia2.html">Multimedia 2 - Videos YouTube</a>
+                        <a href="templates/multimedia3.html">Multimedia 3 - Videos MP4 y Audio</a>
+                    </div>
+                </div>
+
+                <!-- Botón desplegable 2 -->
+                <div class="dropdown">
+                    <button class="dropdown-btn">Menús ▾</button>
+                    <div class="dropdown-content">
+                        <a href="templates/menu1.html">Menú 1 - Estilo Moderno</a>
+                        <a href="templates/menu2.html">Menú 2 - Estilo Clásico</a>
+                        <a href="templates/menu3.html">Menú 3 - Estilo Creativo</a>
+                    </div>
+                </div>
+
+                <!-- Botón normal -->
+                <button class="btn-normal" onclick="location.reload()">Inicio</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; Diseñado por Dasyi Britos</p>
+        </footer>
+    </div>
+
+    <script src="statics/js/script_bienvenida.js"></script>
+</body>
+</html>

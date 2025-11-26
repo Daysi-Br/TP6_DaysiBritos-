@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia 2 - Videos YouTube</title>
+    <link rel="stylesheet" href="../statics/styles.css">
+    <style>
+        .videos-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .video-item {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .video-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+        }
+        
+        .video-item h3 {
+            color: #2d3748;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .video-iframe {
+            width: 100%;
+            height: 250px;
+            border: none;
+            border-radius: 10px;
+        }
+        
+        .video-info {
+            margin-top: 15px;
+            text-align: center;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎬 Videos de YouTube</h1>
+            <p class="descripcion">Disfruta de esta selección de videos educativos y entretenidos</p>
+        </header>
+
+        <div class="videos-container">
+            <div class="video-item">
+                <h3>🚀 Tecnología del Futuro</h3>
+                <iframe class="video-iframe" 
+                        src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                        allowfullscreen>
+                </iframe>
+                <div class="video-info">Video educativo sobre avances tecnológicos</div>
+            </div>
+            
+            <div class="video-item">
+                <h3>🌍 Documental Naturaleza</h3>
+                <iframe class="video-iframe" 
+                        src="https://www.youtube.com/embed/6v2L2UGZJAM"
+                        allowfullscreen>
+                </iframe>
+                <div class="video-info">Explorando los secretos de la naturaleza</div>
+            </div>
+            
+            <div class="video-item">
+                <h3>🎵 Música Relajante</h3>
+                <iframe class="video-iframe" 
+                        src="https://www.youtube.com/embed/jNQXAC9IVRw"
+                        allowfullscreen>
+                </iframe>
+                <div class="video-info">Melodías para relajarse y concentrarse</div>
+            </div>
+        </div>
+
+        <div class="volver-inicio">
+            <button class="btn-normal" onclick="window.location.href='../index.html'">🏠 Volver al Inicio</button>
+        </div>
+    </div>
+</body>
+</html>

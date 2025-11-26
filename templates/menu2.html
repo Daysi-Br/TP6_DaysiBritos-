@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú 2 - Estilo Clásico</title>
+    <link rel="stylesheet" href="../statics/styles.css">
+    <style>
+        .menu-clasico {
+            background: #f5f5f5;
+            border: 3px solid #8B4513;
+            border-radius: 10px;
+            padding: 40px;
+            margin: 40px 0;
+            font-family: 'Georgia', serif;
+        }
+        
+        .menu-clasico-header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 2px solid #8B4513;
+            padding-bottom: 20px;
+        }
+        
+        .menu-clasico-header h2 {
+            color: #8B4513;
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            font-weight: normal;
+        }
+        
+        .menu-clasico-header p {
+            color: #666;
+            font-size: 1.2rem;
+            font-style: italic;
+        }
+        
+        .menu-category {
+            margin-bottom: 40px;
+        }
+        
+        .category-title {
+            color: #8B4513;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+        }
+        
+        .menu-item-clasico {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 1px dashed #ccc;
+        }
+        
+        .item-info h3 {
+            color: #333;
+            margin-bottom: 5px;
+            font-size: 1.3rem;
+        }
+        
+        .item-info p {
+            color: #666;
+            font-size: 1rem;
+            margin: 0;
+        }
+        
+        .item-price {
+            color: #8B4513;
+            font-size: 1.4rem;
+            font-weight: bold;
+        }
+        
+        .menu-divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #8B4513, transparent);
+            margin: 30px 0;
+        }
+
+        /* BOTÓN VOLVER AGREGADO */
+        .volver-inicio {
+            text-align: center;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏛️ Menú Clásico</h1>
+            <p class="descripcion">Elegancia tradicional con diseño atemporal</p>
+        </header>
+
+        <div class="menu-clasico">
+            <div class="menu-clasico-header">
+                <h2>Restaurante Tradicional</h2>
+                <p>"Desde 1985 sirviendo los mejores sabores"</p>
+            </div>
+            
+            <div class="menu-category">
+                <h3 class="category-title">Entradas</h3>
+                <div class="menu-item-clasico">
+                    <div class="item-info">
+                        <h3>Sopa del Día</h3>
+                        <p>Sopa casera preparada con ingredientes frescos</p>
+                    </div>
+                    <div class="item-price">G29.099</div>
+                </div>
+                
+                <div class="menu-item-clasico">
+                    <div class="item-info">
+                        <h3>Bruschetta Italiana</h3>
+                        <p>Pan tostado con tomate, albahaca y aceite de oliva</p>
+                    </div>
+                    <div class="item-price">G40.099</div>
+                </div>
+            </div>
+            
+            <div class="menu-divider"></div>
+            
+            <div class="menu-category">
+                <h3 class="category-title">Platos Principales</h3>
+                <div class="menu-item-clasico">
+                    <div class="item-info">
+                        <h3>Filete Mignon</h3>
+                        <p>Corte premium con puré de papas y vegetales</p>
+                    </div>
+                    <div class="item-price">G68.099</div>
+                </div>
+                
+                <div class="menu-item-clasico">
+                    <div class="item-info">
+                        <h3>Risotto de Champiñones</h3>
+                        <p>Arroz cremoso con champiñones silvestres</p>
+                    </div>
+                    <div class="item-price">G38.099</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BOTÓN VOLVER AGREGADO AQUÍ -->
+        <div class="volver-inicio">
+            <button class="btn-normal" onclick="window.location.href='../index.html'">🏠 Volver al Inicio</button>
+        </div>
+    </div>
+</body>
+</html>
